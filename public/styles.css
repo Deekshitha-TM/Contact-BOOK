@@ -1,0 +1,168 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, #fdf2ff 0, #e3f2ff 35%, #dde7ff 70%, #f7f9ff 100%);
+  color: #111827;
+}
+
+.container {
+  width: min(980px, 94%);
+  margin: 2.2rem auto;
+  display: grid;
+  gap: 1.2rem;
+}
+
+h1 {
+  text-align: center;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: #111827;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 18px;
+  padding: 1.3rem 1.5rem;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.14);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  backdrop-filter: blur(14px);
+}
+
+.input-group {
+  display: grid;
+  gap: 0.4rem;
+  margin-top: 0.8rem;
+}
+
+label {
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: #4b5563;
+}
+
+input {
+  padding: 0.6rem 0.7rem;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  background-color: #f9fafb;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 2px rgba(129, 140, 248, 0.35);
+  background-color: #ffffff;
+}
+
+button {
+  margin-top: 1rem;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #4f46e5, #ec4899);
+  color: #fff;
+  padding: 0.7rem 1.4rem;
+  cursor: pointer;
+  font-weight: 500;
+  box-shadow: 0 14px 30px rgba(79, 70, 229, 0.45);
+  transition: transform 0.1s ease, box-shadow 0.1s ease, filter 0.1s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 18px 40px rgba(79, 70, 229, 0.6);
+  filter: brightness(1.03);
+}
+
+.contacts-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.table-wrap {
+  margin-top: 1rem;
+  overflow-x: auto;
+}
+
+.contacts-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 620px;
+  border-radius: 14px;
+  overflow: hidden;
+  background-color: #ffffff;
+  box-shadow: 0 12px 35px rgba(15, 23, 42, 0.08);
+}
+
+.contacts-table th,
+.contacts-table td {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 0.75rem 0.9rem;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+.contacts-table th {
+  background: linear-gradient(135deg, #eef2ff, #e0f2fe);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #4b5563;
+}
+
+.contacts-table tr:hover td {
+  background: #f9fafb;
+}
+
+.actions {
+  margin-top: 1rem;
+  display: flex;
+  gap: 0.6rem;
+  margin: 0;
+}
+
+.actions button {
+  margin-top: 0;
+}
+
+.btn-danger {
+  background: linear-gradient(135deg, #f97373, #ef4444);
+  box-shadow: 0 10px 22px rgba(239, 68, 68, 0.4);
+}
+
+.btn-danger:hover {
+  filter: brightness(1.05);
+  box-shadow: 0 14px 28px rgba(239, 68, 68, 0.55);
+}
+
+.btn-secondary {
+  background: linear-gradient(135deg, #64748b, #0f172a);
+  box-shadow: 0 10px 22px rgba(15, 23, 42, 0.4);
+}
+
+.btn-secondary:hover {
+  filter: brightness(1.03);
+  box-shadow: 0 14px 28px rgba(15, 23, 42, 0.55);
+}
+
+.message {
+  margin-top: 0.8rem;
+  color: #6b7280;
+  font-size: 0.86rem;
+}
+
+@media (max-width: 600px) {
+  .contacts-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
